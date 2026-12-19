@@ -1,0 +1,8 @@
+{
+  "name": "sarf-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SARF personal budgeting PWA",
+  "scripts": { "test": "node --test tests/core.test.js", "check": "node --check app.js && node --check core.js" },
+  "engines": { "node": ">=18" }
+}

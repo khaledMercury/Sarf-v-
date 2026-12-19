@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8f5"><meta name="description" content="صَرْف — ميزانيتك على أسلوب حياتك">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="صَرْف"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+  <title>SARF | صَرْف</title>
+</head>
+<body>
+  <div id="splash" aria-hidden="true"><span class="brand-mark">ص</span><b>SARF</b><small>ميزانيتك على أسلوب حياتك</small></div>
+  <div class="app-shell">
+    <header class="topbar"><a class="brand" href="#home" aria-label="SARF home"><span class="brand-mark">ص</span><span><b>SARF</b><small>صَرْف</small></span></a><div class="top-actions"><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button><button class="avatar" id="profileShortcut" aria-label="Profile">س</button></div></header>
+    <main id="view" tabindex="-1" aria-live="polite"></main>
+    <nav class="bottom-nav" aria-label="التنقل الرئيسي">
+      <button data-tab="home" class="nav-item active"><span>⌂</span><small>الرئيسية</small></button>
+      <button data-tab="categories" class="nav-item"><span>▦</span><small>تصنيفاتي</small></button>
+      <button data-tab="add" class="nav-item add-nav"><span>＋</span><small>إضافة</small></button>
+      <button data-tab="reports" class="nav-item"><span>▥</span><small>التقارير</small></button>
+      <button data-tab="profile" class="nav-item"><span>◉</span><small>حسابي</small></button>
+    </nav>
+  </div>
+  <div id="modalRoot"></div><div id="toast" role="status" aria-live="polite"></div>
+  <script src="core.js"></script><script src="app.js"></script>
+</body></html>
